@@ -6,7 +6,7 @@ try:
     from colorama import Fore, Style, init
     init(autoreset=True)
 except ImportError:
-    # Fallback if colorama isn't installed
+    
     class Dummy:
         def __getattr__(self, _): return ""
     Fore = Style = Dummy()
